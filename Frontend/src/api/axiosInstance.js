@@ -1,0 +1,17 @@
+import axios from "axios";
+
+console.log("BASE URL:", import.meta.env.VITE_BACKEND_URL); // 👈 ADD THIS
+
+const axiosInstance = axios.create({
+  baseURL: import.meta.env.VITE_BACKEND_URL,
+});
+
+axiosInstance.interceptors.request.use((req) => {
+  const token = localStorage.getItem("token");
+  if (token) {
+    req.headers.Authorization = `Bearer ${token}`;
+  }
+  return req;
+});
+
+export default axiosInstance;
