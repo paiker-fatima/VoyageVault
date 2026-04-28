@@ -1,6 +1,6 @@
 # VoyageVault
 
-A full-stack social travel application that enables users to discover, share, and discuss travel experiences at nearby locations.
+A full-stack travel experience sharing application that enables users to discover, share, and discuss travel experiences at nearby locations.
 
 ## 📋 Table of Contents
 
